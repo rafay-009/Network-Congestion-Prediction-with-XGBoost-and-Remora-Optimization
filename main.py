@@ -14,6 +14,8 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from PIL import Image, ImageTk
 import io
 
+import utils.transport
+import utils.session
 # Step 1: Generate synthetic dataset
 np.random.seed(42)
 n_samples = 1000
